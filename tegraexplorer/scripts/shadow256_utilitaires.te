@@ -953,7 +953,7 @@ restore_choidujour_special_files = {
 		while (i < file.files.len()){
 			temp_microSD_restore_file = ""
 			hekateConfigFileFounded = 0
-			temp_microSD_restore_file = combinepath(temp_microSD_restore_file, file.files[i])
+			temp_microSD_restore_file = combinepath(microSD_restoreFolderPath, file.files[i])
 			if (file.files[i] == "hekate_ipl.ini"){
 				hekateConfigFileFounded = 1
 			}

@@ -1,5 +1,15 @@
 <h1>Changelog du pack switch_AIO_LS_pack</h1>
 &nbsp;
+<h2>version 5.27.4B</h2>
+&nbsp;
+<ul>
+<li>Correction du chemin de LockSmith-RCM qui était mis au mauvais endroit (dossier "LockSmith" à supprimer manuellement de la SD).</li>
+<li>Mise à jour de LockSmith-RCM.</li>
+<li>Mise à jour de Sphaira.</li>
+<li>Mise à jour de Ultrahand-nx-ovloader et de Ultrahand-overlay.</li>
+<li>Correction de bugs dans le script TegraExplorer.</li>
+</ul>
+&nbsp;
 <h2>version 5.27.3B</h2>
 &nbsp;
 <ul>
