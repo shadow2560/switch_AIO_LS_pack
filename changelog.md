@@ -1,5 +1,16 @@
 <h1>Changelog du pack switch_AIO_LS_pack</h1>
 &nbsp;
+<h2>version 5.27.6B</h2>
+&nbsp;
+<ul>
+<li>Mise à jour du homebrew AIO_LS_pack_Updater en version 7.17.00 apportant les changements suivants:
+<ul>
+<li>Ajout de la possibilité de télécharger et d'installer un firmware choisi, durant l'installation du pack ou du firmware (hors auto-config qui choisira toujours le firmware du pack), merci au projet nX_Firmware de tHZoria. Dans ce cadre un nouveau paramètre permettant d'indiquer l'url d'un fichier ini contenant les liens et sha256 des différents firmwares a été ajouté.</li>
+<li>Correction de bugs et de détection d'erreurs dans les fonctions de téléchargement.</li>
+<li>Améliorations diverses du lecteur d'écran dans différents contextes.</li>
+</ul></li>
+</ul>
+&nbsp;
 <h2>version 5.27.5B</h2>
 &nbsp;
 <ul>
@@ -8,6 +19,7 @@
 <li>Mise à jour de la Libnx embarquée.</li>
 <li>La libnx embarquée modifie également certains éléments liés à l'affichage vi pour pouvoir afficher des fenêtres en superposition du homebrew, ces fenêtres sont faites pour afficher uniquement du texte et sont totalement compatibles avec le lecteur d'écran.</li>
 <li>Changement de la façon d'afficher les changelogs, n'est plus dépendant du navigateur web mais doit respecter certaines règles html simples (titres h1 à h6 affichés, "p", "ul" et "li" affichent leur texte également (listes imbriqués possibles), "br" et "br/" affichent une ligne vide, tout autre éléments n'est pas affiché et quelques caractères spéciaux html peuvent être affichés s'ils sont affichés avec leur code). Un fichier html mal formé pourrait faire planter le parser qui est volontairement très minimaliste.</li>
+<li>Les changelogs peuvent être liés à la langue du homebrew, pour cela l'adresse de téléchargement doit être la même que celle de base avec le sufixe "_CodeLangue" entre la fin du nom du fichier et le point de l'extension (par exemple "changelog.html" à la fin de l'url peut avoir la variante "changelog_fr.html" et le fichier sera récupéré si le homebrew est en français et s'il n'existe pas alors l'adresse de base sera tentée).</li>
 <li>Le lecteur d'écran possède maintenant un raccourci pour annoncer la date et l'heure et un autre pour annoncer l'adresse IP locale si elle est définie.</li>
 <li>Le nouvel affichage des changelogs est totalement compatible avec le lecteur d'écran et ses fonctions.</li>
 <li>Correction d'un bug lors du téléchargement d'un fichier en mémoire qui pouvait indiquer une réussite alors qu'une erreur s'était produite.</li>
