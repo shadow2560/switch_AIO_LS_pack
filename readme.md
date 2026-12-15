@@ -16,7 +16,6 @@ Ce pack fonctionne pour tous les modèles de Switch.
 <li>Dossier "config": Il contient des fichiers de configuration pour certains homebrew.</li>
 <li>Dossier "dernier_firmware_compatible": Il contient le dernier firmware compatible avec le pack, il est très important de supprimer ce dossier ou son contenu si vous faites une mise à jour manuelle du pack sans utiliser le script de nettoyage avant.</li>
 <li>Dossier "nsp_forwarders": Quelques raccourcis (forwarders) à installer pour certains homebrews du pack pour ceux qui le souhaite.</li>
-<li>Dossier "payloads": Contient les payloads du pack, utile pour les lanceurs de payloads fonctionnant avec les consoles de type Erista.</li>
 <li>Dossier "switch": Contient les homebrews.</li>
 <li>Dossier "tegraexplorer": Contient un script pour ce même payload qui sert de boîte à outils, très utile lors d'un dépannage.</li>
 <li>Dossier "themes": Contient les patches utilisés par le homebrew gérant les thèmes.</li>
@@ -24,10 +23,12 @@ Ce pack fonctionne pour tous les modèles de Switch.
 <li>Fichier "A propos de switch_AIO_LS_pack.html": Ce fichier, contient la documentation.</li>
 <li>Fichiers "boot.dat" et "boot.ini": Ces fichiers fonctionnent ensemble, le premier est le fichier qui était utilisé pour lancer le dongle SX Gear et le second fichier indique quel payload doit être lancé. Ces fichiers sont particulièrement utiles pour ceux ayant des dongles ou puces lançant SXOS auparavant.</li>
 <li>Fichier "exosphere.ini": Un fichier servant à la configuration d'Atmosphere.</li>
+<li>Fichier "firmware.bin": Le firmware HWFly, flashable avec le payload Modchip_toolbox.</li>
 <li>Fichier "hbmenu.nro": Le lanceur de homebrews.</li>
 <li>Fichier "pack_version.txt": Contient juste le numéro de la version du pack, ceci sert au homebrew AIO_LS_pack_Updater pour savoir sur quelle version du pack se trouve la console et proposer les actions adéquates.</li>
 <li>Fichier "payload.bin": C'est le payload Hekate renommé, sert à démarrer Hekate sur la plupart des puces ou configurations de puces actuelles. C'est également le fichier pointé par le fichier "boot.ini".</li>
 <li>Fichier "start.bin": C'est le payload Hekate renommé, ce fichier sert à lancer Hekate pour certaines configurations de puce type Trinket.</li>
+<li>Fichier "update.bin": Le firmware Picofly, flashable avec le payload Modchip_toolbox.</li>
 </ul>
 <h2>CFWs</h2>
 <ul>
@@ -37,6 +38,8 @@ Ce pack fonctionne pour tous les modèles de Switch.
 <ul>
 <li><a target="_blank" href="https://github.com/CTCaer/hekate">Hekate</a></li>
 <li><a target="_blank" href="https://github.com/shadow2560/LockSmith-RCM">LockSmith-RCM</a></li>
+<li><a target="_blank" href="https://github.com/Creased/HWTest-RCM">HWTest-RCM</a></li>
+<li><a target="_blank" href="https://github.com/hndrbrm/modchip-toolbox/">modchip-toolbox</a></li>
 <li><a target="_blank" href="https://github.com/hwfly-nx/">Le projet HWFly</a></li>
 <li><a target="_blank" href="https://github.com/Ansem-SoD/Picofly">Les fichiers pour le Picofly</a>, voir aussi <a target="_blank" href="https://gbatemp.net/threads/picofly-aio-thread.628951/">ce sujet sur GBATemp</a> et <a target="_blank" href="https://gbatemp.net/threads/picofly-a-hwfly-switch-modchip.622701/page-78#post-10090767">ce poste pouur voir les mises à jour pour les fichiers du Picofly</a></li>
 <li><a target="_blank" href="https://github.com/suchmememanyskill/TegraExplorer">TegraExplorer</a></li>

@@ -1,5 +1,19 @@
 <h1>Changelog du pack switch_AIO_LS_pack</h1>
 &nbsp;
+<h2>version 5.27.7B</h2>
+&nbsp;
+<ul>
+<li>Ajout du payload HWTest-RCM.</li>
+<li>Remplacement des payloads HWFly_toolbox et Picofly-toolbox par le payload Modchip_toolbox. Les firmwares HWFly et Picofly ont également été ajoutés pour pouvoir être flashés directement via ce nouveau payload.</li>
+<li>Dernier firmware compatible mis à jour en version 23.6.0.</li>
+<li>Mise à jour d'Atmosphere.</li>
+<li>Mise à jour de Hekate.</li>
+<li>Mise à jour du homebrew AIO_LS_pack_Updater en version 7.18.00 apportant les changements suivants:
+<ul>
+<li>Quelques améliorations du code et des annonces du lecteur d'écran.</li>
+</ul></li>
+</ul>
+&nbsp;
 <h2>version 5.27.6B</h2>
 &nbsp;
 <ul>
