@@ -1,8 +1,57 @@
 <h1>Changelog du pack switch_AIO_LS_pack</h1>
 &nbsp;
+<h2>version 5.28.0</h2>
+&nbsp;
+<ul>
+<li>Ajout du payload HWTest-RCM.</li>
+<li>Remplacement des payloads HWFly_toolbox et Picofly-toolbox par le payload Modchip_toolbox. Les firmwares HWFly et Picofly ont également été ajoutés pour pouvoir être flashés directement via ce nouveau payload.</li>
+<li>Dernier firmware compatible mis à jour en version 23.6.0.</li>
+<li>Correction du chemin de LockSmith-RCM qui était mis au mauvais endroit (dossier "LockSmith" à supprimer manuellement de la SD).</li>
+<li>Correction de bugs dans le script TegraExplorer.</li>
+<li>Mise à jour d'Atmosphere, de Hekate, de LockSmith-RCM, de Ultrahand-nx-ovloader, de Ultrahand-overlay et de Sphaira vers la dernière version de ceux-ci.</li>
+<li>Mise à jour du homebrew AIO_LS_pack_Updater en version 7.19.00 apportant les changements suivants:
+<ul>
+<li>Mise à jour de la Libnx embarquée.</li>
+<li>La libnx embarquée modifie également certains éléments liés à l'affichage vi pour pouvoir afficher des fenêtres en superposition du homebrew, ces fenêtres sont faites pour afficher uniquement du texte et sont totalement compatibles avec le lecteur d'écran.</li>
+<li>Mise à jour du Espeak-ng embarqué.</li>
+<li>Les données du dossier "romfs/espeak-ng-data" ont été réduite au maximum en embarquant uniquement les données nécessaires au homebrew pour réduire la taille final de celui-ci.</li>
+<li>Correction d'un crash qui survenait pendant l'installation d'un firmware avec le lecteur d'écran activé.</li>
+<li>Ajout d'un lanceur de payloads présents dans "bootloader/payloads" pour les consoles Erista.</li>
+<li>Le calcul du sha256 du pack et du homebrew lors de la mise à jour est nettement plus rapide qu'avant et ces fonctions de calcul de sha256 ont été globalement retravaillées.</li>
+<li>Changement de la façon d'afficher les changelogs, n'est plus dépendant du navigateur web mais doit respecter certaines règles html simples (titres h1 à h6 affichés, "p", "ul" et "li" affichent leur texte également (listes imbriqués possibles), "br" et "br/" affichent une ligne vide, tout autre éléments n'est pas affiché et quelques caractères spéciaux html peuvent être affichés s'ils sont affichés avec leur code). Un fichier html mal formé pourrait faire planter le parser qui est volontairement très minimaliste.</li>
+<li>Les changelogs peuvent être liés à la langue du homebrew, pour cela l'adresse de téléchargement doit être la même que celle de base avec le sufixe "_CodeLangue" entre la fin du nom du fichier et le point de l'extension (par exemple "changelog.html" à la fin de l'url peut avoir la variante "changelog_fr.html" et le fichier sera récupéré si le homebrew est en français et s'il n'existe pas alors l'adresse de base sera tentée).</li>
+<li>Le nouvel affichage des changelogs est totalement compatible avec le lecteur d'écran et ses fonctions.</li>
+<li>Correction d'un bug lors du téléchargement d'un fichier en mémoire qui pouvait indiquer une réussite alors qu'une erreur s'était produite.</li>
+<li>L'affichage de l'aide repose maintenant sur le même type de fenêtre qui affiche le changelog, ceci ne change pas grand chose pour l'utilisateur pour l'instant mais l'aide pourra profiter de la lecture dynamique possible avec ce type de fenêtre si elle devient plus grande que la taille de l'écran un jour.</li>
+<li>Ajout de la possibilité de télécharger et d'installer un firmware choisi, durant l'installation du pack ou du firmware (hors auto-config qui choisira toujours le firmware du pack), merci au projet nX_Firmware de tHZoria. Dans ce cadre un nouveau paramètre permettant d'indiquer l'url d'un fichier ini contenant les liens et sha256 des différents firmwares a été ajouté.</li>
+<li>Correction de bugs et de détection d'erreurs dans les fonctions de téléchargement.</li>
+<li>Le journal de debug n'est plus supprimé à chaque démarrage du homebrew pour pouvoir conserver plusieurs sessions dans les logs (4 MB max pour le fichier, au-delà il est réinitialisé au prochain démarrage du homebrew).</li>
+<li>Ajout d'un historique de console de 2000 lignes à la console des logs qui peut maintenant servir à la revue virtuelle du lecteur d'écran, pratique pour consulter le log d'installation du pack au complet par exemple.</li>
+<li>Nouveaux raccourcis ajoutés à la revue virtuelle du lecteur d'écran.</li>
+<li>Le lecteur d'écran possède maintenant un raccourci pour annoncer la date et l'heure et un autre pour annoncer l'adresse IP locale si elle est définie.</li>
+<li>La revue virtuelle du lecteur d'écran ne se ferme plus d'elle-même lors de la lecture d'une console vide.</li>
+<li>Vocalisation de certains éléments modifiés pour être plus instructifs sans être interrompus par d'autres messages.</li>
+<li>Le menu d'aide pour le lecteur d'écran utilise maintenant plusieurs variables comme le menu d'aide général pour éviter des lignes trop longues dans les fichiers ini de traduction.</li>
+<li>Les paramètres pour activer/désactiver certaines options de debug dans le code ont été centralisées.</li>
+<li>Diverses améliorations du code et des annonces du lecteur d'écran.</li>
+<li>Ajout de possibilités de debug pour simplifier de possibles futurs recherches.</li>
+<li>D'autres améliorations et corrections de bugs que j'ai probablement oublié de noter.</li>
+</ul></li>
+</ul>
+&nbsp;
+<h2>version 5.27.9B</h2>
+&nbsp;
+<ul>
+<li>Mise à jour du homebrew AIO_LS_pack_Updater en version 7.19.00 apportant les changements suivants:
+<ul>
+<li>Ajout d'un lanceur de payloads présents dans "bootloader/payloads" pour les consoles Erista.</li>
+</ul></li>
+</ul>
+&nbsp;
 <h2>version 5.27.8B</h2>
 &nbsp;
 <ul>
+<li>Mise à jour de LockSmith-RCM.</li>
 <li>Mise à jour de Sphaira.</li>
 </ul>
 &nbsp;
