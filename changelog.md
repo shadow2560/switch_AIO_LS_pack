@@ -1,5 +1,17 @@
 <h1>Changelog du pack switch_AIO_LS_pack</h1>
 &nbsp;
+<h2>version 5.28.1B</h2>
+&nbsp;
+<ul>
+
+<li>Mise à jour du homebrew AIO_LS_pack_Updater en version 7.20.00 apportant les changements suivants:
+<ul>
+<li>L'affichage des informations de la console utilise la même méthode d'affichage que l'affichage de l'aide.</li>
+<li>Le menu principal a un affichage dynamique qui lui permet d'avoir un défilement si le menu ne  peut pas être intégralement affiché dans sa fenêtre.</li>
+<li>Ajout de marqueurs de défilement dans les fenêtres pouvant utiliser ce type de navigation.</li>
+</ul></li>
+</ul>
+&nbsp;
 <h2>version 5.28.0</h2>
 &nbsp;
 <ul>
